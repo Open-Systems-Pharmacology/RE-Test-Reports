@@ -1,37 +1,37 @@
-16/11/2026 - 05:08:28
+23/11/2026 - 06:40:55
 Loading Simulations onto Qualification Workflow
-16/11/2026 - 05:08:28
+23/11/2026 - 06:40:55
 Simulations loading completed in 0 min
-16/11/2026 - 05:08:28
+23/11/2026 - 06:40:55
 Reporting Engine Information:
-Date: 16/11/2026 - 05:08:28
+Date: 23/11/2026 - 06:40:55
 User Information:
-Computer Name: runnervmm7ud1
+Computer Name: runnervmbpeip
 User: runneradmin
 Login: runneradmin
 System is NOT validated
 System versions:
 R version: R version 4.6.2 (2026-10-29 ucrt)
-OSP Suite Package version: 13.0.1.9013
+OSP Suite Package version: 13.0.1.9020
 OSP Reporting Engine version: 2.4.7
 tlf version: 1.6.2.9003
-16/11/2026 - 05:08:28
+23/11/2026 - 06:40:55
 Starting run of Qualification Workflow
-16/11/2026 - 05:08:28
+23/11/2026 - 06:40:55
 Starting run of Simulation task
-16/11/2026 - 05:08:28
+23/11/2026 - 06:40:55
 Splitting simulations for parallel run: 1 simulations split into 1 subsets
-16/11/2026 - 05:08:28
+23/11/2026 - 06:40:55
 Starting run of subset simulations
-16/11/2026 - 05:08:29
+23/11/2026 - 06:40:58
 Simulation task completed in 0 min
-16/11/2026 - 05:08:29
+23/11/2026 - 06:40:58
 Starting run of Plot Merged Goodness of Fit task
-16/11/2026 - 05:08:31
-Plot Merged Goodness of Fit task completed in 0 min
-16/11/2026 - 05:08:31
+23/11/2026 - 06:41:02
+Plot Merged Goodness of Fit task completed in 0.1 min
+23/11/2026 - 06:41:02
 Starting run of Plot Time Profiles task
-16/11/2026 - 05:08:47
-Plot Time Profiles task completed in 0.3 min
-16/11/2026 - 05:08:47
-Qualification Workflow completed in 0.3 min
+23/11/2026 - 06:41:34
+Plot Time Profiles task completed in 0.5 min
+23/11/2026 - 06:41:34
+Qualification Workflow completed in 0.6 min
